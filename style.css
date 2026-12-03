@@ -652,3 +652,36 @@ h4 {
     grid-column: span 2;
   }
 }
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Account for sticky navigation */
+section[id] {
+  scroll-margin-top: 100px;
+}
+
+/* Smooth project filtering */
+.project-item {
+  opacity: 1;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.project-item.hidden {
+  opacity: 0;
+  transform: translateY(8px);
+  display: none;
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .project-item {
+    transition: none;
+  }
+}
