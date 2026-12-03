@@ -2,45 +2,74 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Natalia Neal's professional portfolio, highlighting commercial real estate, leadership, and professional experiences.">
+
   <title>Natalia Neal | Portfolio</title>
-  <link rel="stylesheet" href="style.css" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+
+  <!-- NAVIGATION -->
   <header id="top">
-    <nav class="navbar" aria-label="Primary Navigation">
-      <a href="index.html" class="brand">Natalia Neal</a>
-      <div>
+    <nav class="navbar">
+      <a href="#top" class="brand">Natalia Neal</a>
+
+      <div class="nav-links">
         <a href="#about">About Me</a>
-        <a href="#projects">Projects & Experience</a>
+        <a href="#projects">Experience</a>
         <a href="#contact">Contact</a>
       </div>
     </nav>
 
-    <div class="section">
+    <!-- HERO -->
+    <section class="hero">
+      <p class="eyebrow">PERSONAL & PROFESSIONAL PORTFOLIO</p>
+
       <h1>Natalia Neal</h1>
-      <p>
-        Junior Finance major at Baylor University’s Hankamer School of Business
-        with a focus on commercial real estate.
+
+      <p class="hero-description">
+        Finance student at Baylor University's Hankamer School of Business
+        with a focus on commercial real estate, relationship building,
+        and professional development.
       </p>
-      <a href="#projects" class="btn-primary">Explore My Work</a>
-      <a href="#contact" class="btn-outline">Get in Touch</a>
-    </div>
+
+      <div class="hero-buttons">
+        <a href="#projects" class="btn-primary">Explore My Experience</a>
+        <a href="#contact" class="btn-outline">Get in Touch</a>
+      </div>
+
+      <p class="hero-location">Baylor University · Waco, Texas · Originally from East Hampton, New York</p>
+    </section>
   </header>
 
   <main>
+
+    <!-- ABOUT ME -->
     <section id="about" class="section">
-      <h2>About Me</h2>
-      <div class="card">
+      <div class="section-heading">
+        <p class="eyebrow">A LITTLE ABOUT ME</p>
+        <h2>Getting to Know Me</h2>
+      </div>
+
+      <div class="card about-card">
+
         <h3>Background</h3>
         <p>
-          Originally from East Hampton, New York, I am a junior Finance major at
-          Baylor University’s Hankamer School of Business with an expected
-          graduation date of December 2027. My interest in commercial real estate
-          first sparked during my senior year of high school after watching
-          Serhant’s reality series <em>Owning Manhattan</em>, and since then I
-          have been focused on pursuing commercial real estate in New York City.
+          Originally from East Hampton, New York, I am a Finance major at
+          Baylor University's Hankamer School of Business with an expected
+          graduation date of December 2027. My interest in commercial real
+          estate first sparked during my senior year of high school after
+          watching Serhant's reality series <em>Owning Manhattan</em>.
+          Since then, I have been focused on pursuing a career in commercial
+          real estate, particularly in New York City.
         </p>
 
         <h3>Interests</h3>
@@ -50,21 +79,21 @@
           astronomy and astrophysics, even founding my high school's astronomy
           club, and I still enjoy keeping up with space news. In my downtime,
           fitness is a big part of my routine through daily workouts and walks,
-          alongside reading, singing, and simply being social, meeting new
-          people, and building community.
+          alongside reading, singing, meeting new people, and building community.
         </p>
 
         <h3>Goals</h3>
         <p>
           Professionally, I am working toward a Summer 2027 commercial real
-          estate brokerage internship in New York City and a full-time role at a
-          CRE brokerage firm after graduating in December 2027. While at Baylor,
-          I want to make the most of college through campus resources, networks,
-          professors, and peers, while continuing to grow spiritually in my
-          relationship with Christ, academically, and socially.
+          estate brokerage internship in New York City and a full-time role
+          at a CRE brokerage firm after graduating in December 2027. While
+          at Baylor, I want to make the most of college through campus
+          resources, networks, professors, and peers while continuing to
+          grow academically, professionally, and personally.
         </p>
 
         <h3>Skills</h3>
+
         <div class="skills-grid">
           <div>
             <h4>Technical Skills</h4>
@@ -75,82 +104,133 @@
               <li>Adobe Premiere</li>
             </ul>
           </div>
+
           <div>
-            <h4>Soft Skills</h4>
+            <h4>Professional Skills</h4>
             <ul>
               <li>Relationship Building & Networking</li>
               <li>Interpersonal Communication</li>
-              <li>Networking</li>
+              <li>Presentation & Public Speaking</li>
               <li>Time Management & Organization</li>
               <li>Adaptability & Initiative</li>
             </ul>
           </div>
         </div>
+
       </div>
     </section>
 
+    <!-- EXPERIENCE -->
     <section id="projects" class="section">
-      <h2>Projects & Experience</h2>
-      <p>Filter highlights by category:</p>
+      <div class="section-heading">
+        <p class="eyebrow">WHAT I'VE BEEN INVOLVED IN</p>
+        <h2>Projects & Experience</h2>
+        <p class="section-intro">
+          A collection of experiences, leadership roles, and opportunities
+          that have shaped my interests and professional development.
+        </p>
+      </div>
 
+      <!-- FILTER BUTTONS -->
       <div class="filter-bar">
-        <button type="button" class="filter-btn active" data-filter="all">All</button>
-        <button type="button" class="filter-btn" data-filter="real-estate">
-          Real Estate & Leadership
+        <button type="button" class="filter-btn active" data-filter="all">
+          All
         </button>
-        <button type="button" class="filter-btn" data-filter="analytics">
-          Analytics & Projects
+
+        <button type="button" class="filter-btn" data-filter="real-estate">
+          Real Estate
+        </button>
+
+        <button type="button" class="filter-btn" data-filter="leadership">
+          Leadership & Campus
         </button>
       </div>
 
-      <article class="card project-item" data-category="real-estate">
-        <h3>Real Estate Network at Baylor: Internal VP & Student Relations</h3>
-        <p>
-          Speak with 10+ commercial real estate professionals on investment
-          sales, valuation, and market trends, act as the communication link
-          between leadership and members, and coordinate event logistics and
-          PowerPoint presentations.
-        </p>
-        <a href="experiences/real-estate-network.html" class="learn-more">
-          Learn More &rarr;
-        </a>
-      </article>
+      <div class="projects-container">
 
-      <article class="card project-item" data-category="real-estate">
-        <h3>NYU Schack Student Summit & Marcus & Millichap Conference</h3>
-        <p>
-          Represented Baylor's Hankamer School of Business at the NYU Schack
-          Student Summit in New York City and attended the two-day Marcus &
-          Millichap Future Talent Conference, building connections across
-          investment sales, lending, development, and NYC real estate.
-        </p>
-        <a href="experiences/nyu-srec.html" class="learn-more">
-          Learn More &rarr;
-        </a>
-      </article>
+        <!-- REAL ESTATE NETWORK -->
+        <article class="card project-item" data-category="real-estate">
+          <p class="card-label">LEADERSHIP · COMMERCIAL REAL ESTATE</p>
 
-      <article class="card project-item" data-category="real-estate">
-        <h3>Vertical Ministries: Hospitality Team</h3>
-        <p>
-          Support weekly worship gatherings through hospitality, event
-          preparation, chapel check-in, and donor appreciation. Selected to
-          serve as Hospitality Team Lead for 2027.
-        </p>
-        <a href="experiences/vertical-ministries.html" class="learn-more">
-          Learn More &rarr;
-        </a>
-      </article>
+          <h3>Baylor Real Estate Network</h3>
+
+          <h4>Internal VP & Student Relations</h4>
+
+          <p>
+            Serve on the executive board, helping connect students with
+            commercial real estate professionals and opportunities. Support
+            organizational operations, student engagement, event logistics,
+            and member recruitment while building relationships across the industry.
+          </p>
+
+          <a href="real-estate-network.html" class="learn-more">
+            Learn More <span>→</span>
+          </a>
+        </article>
+
+        <!-- NYU AND MARCUS & MILLICHAP -->
+        <article class="card project-item" data-category="real-estate">
+          <p class="card-label">INDUSTRY EXPOSURE · NETWORKING</p>
+
+          <h3>NYU Schack Student Summit & Marcus & Millichap Conference</h3>
+
+          <h4>Professional Development</h4>
+
+          <p>
+            Represented Baylor's Hankamer School of Business at NYU's
+            Real Estate Student Summit in New York City and attended the
+            two-day Marcus & Millichap Future Talent Conference. Built
+            connections across investment sales, lending, development,
+            and the broader New York real estate industry.
+          </p>
+
+          <a href="nyu-srec.html" class="learn-more">
+            Learn More <span>→</span>
+          </a>
+        </article>
+
+        <!-- VERTICAL MINISTRIES -->
+        <article class="card project-item" data-category="leadership">
+          <p class="card-label">CAMPUS INVOLVEMENT · SERVICE</p>
+
+          <h3>Vertical Ministries</h3>
+
+          <h4>Hospitality Team & 2027 Hospitality Team Lead</h4>
+
+          <p>
+            Serve on the Hospitality Team through weekly event preparation,
+            catering setup, chapel check-in, and donor appreciation.
+            Selected to serve as Hospitality Team Lead for 2027, helping
+            coordinate and support the team's responsibilities.
+          </p>
+
+          <a href="vertical-ministries.html" class="learn-more">
+            Learn More <span>→</span>
+          </a>
+        </article>
+
+      </div>
     </section>
 
+    <!-- CONTACT -->
     <section id="contact" class="section">
-      <h2>Contact & Resume</h2>
-      <div class="card">
+      <div class="section-heading">
+        <p class="eyebrow">LET'S CONNECT</p>
+        <h2>Contact & Resume</h2>
+        <p class="section-intro">
+          I would love to connect, exchange ideas, and learn more about
+          opportunities within the commercial real estate industry.
+        </p>
+      </div>
+
+      <div class="card contact-card">
         <p>
           <strong>Email:</strong>
           <a href="mailto:Natalia.paolaneal@gmail.com">
-            natalia.paolaneal@gmail.com
+            Natalia.paolaneal@gmail.com
           </a>
         </p>
+
         <p>
           <strong>LinkedIn:</strong>
           <a href="https://www.linkedin.com/in/natalia-neal"
@@ -158,16 +238,22 @@
             linkedin.com/in/natalia-neal
           </a>
         </p>
-        <p>
-          <a href="resume.pdf" class="btn-primary"
-             target="_blank" rel="noopener noreferrer">
-            Download Resume (PDF)
-          </a>
-        </p>
+
+        <a href="resume.pdf" class="btn-primary resume-button" target="_blank">
+          View Resume (PDF)
+        </a>
       </div>
     </section>
+
   </main>
 
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© 2026 Natalia Neal · Personal Portfolio</p>
+    <a href="#top">Back to Top ↑</a>
+  </footer>
+
   <script src="script.js"></script>
+
 </body>
 </html>
