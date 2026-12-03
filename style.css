@@ -406,3 +406,249 @@ h4 {
     padding: 2.5rem 1rem;
   }
 }
+
+/* ===== EXPERIENCE DETAIL PAGES ===== */
+
+.eyebrow {
+  color: var(--lavender);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  margin-bottom: 0.8rem;
+}
+
+.detail-header {
+  text-align: center;
+  padding: 3.5rem 1.5rem;
+  background: linear-gradient(180deg, #f6eef5 0%, var(--bg) 100%);
+  border-bottom: 1px solid var(--border);
+}
+
+.detail-header h1 {
+  margin-bottom: 1rem;
+}
+
+.detail-header p {
+  max-width: 700px;
+  margin: 0 auto;
+  color: var(--muted);
+}
+
+.detail-page {
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 3.75rem 1.5rem;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 2rem;
+  color: var(--primary);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  text-decoration: none;
+}
+
+.back-link:hover {
+  color: var(--lavender);
+}
+
+/* STAGGERED PHOTO GALLERY */
+
+.masonry-gallery {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  grid-auto-rows: 34px;
+  gap: 14px;
+  margin: 1.5rem 0 3rem;
+}
+
+.gallery-tile {
+  position: relative;
+  overflow: hidden;
+  border-radius: 9px;
+  background: var(--blush);
+  border: 1px solid var(--border);
+  min-width: 0;
+}
+
+.gallery-tile img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.gallery-tile:hover img {
+  transform: scale(1.04);
+}
+
+.gallery-tile figcaption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 2rem 1rem 0.8rem;
+  color: white;
+  font-size: 0.8rem;
+  background: linear-gradient(
+    transparent,
+    rgba(43, 33, 48, 0.75)
+  );
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.gallery-tile:hover figcaption {
+  opacity: 1;
+}
+
+/* Varying image sizes */
+
+.gallery-tile:nth-child(1) {
+  grid-column: span 4;
+  grid-row: span 7;
+}
+
+.gallery-tile:nth-child(2) {
+  grid-column: span 8;
+  grid-row: span 5;
+}
+
+.gallery-tile:nth-child(3) {
+  grid-column: span 5;
+  grid-row: span 5;
+}
+
+.gallery-tile:nth-child(4) {
+  grid-column: span 4;
+  grid-row: span 7;
+}
+
+.gallery-tile:nth-child(5) {
+  grid-column: span 4;
+  grid-row: span 5;
+}
+
+.gallery-tile.tile-wide {
+  grid-column: span 8;
+}
+
+.gallery-tile.tile-tall {
+  grid-row: span 8;
+}
+
+/* INFORMATION SECTIONS */
+
+.detail-content {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--lavender);
+  padding: 2.25rem;
+  margin: 1.5rem 0;
+  border-radius: 10px;
+  box-shadow: 0 10px 28px rgba(94, 58, 110, 0.04);
+}
+
+.detail-content h2 {
+  font-size: 1.75rem;
+}
+
+.detail-content h3 {
+  margin-top: 1.5rem;
+}
+
+.detail-content p {
+  margin-bottom: 1rem;
+}
+
+.detail-content ul {
+  padding-left: 1.25rem;
+}
+
+.detail-content li {
+  margin-bottom: 0.5rem;
+}
+
+/* LEARN MORE BUTTON */
+
+.card .learn-more {
+  display: inline-block;
+  margin-top: 0.75rem;
+  padding: 0.7rem 1.5rem;
+  background: var(--primary);
+  color: #ffffff !important;
+  border: 1px solid var(--primary);
+  border-radius: 6px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.11em;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.card .learn-more:hover {
+  background: #482b55;
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+  .masonry-gallery {
+    grid-template-columns: repeat(6, 1fr);
+    grid-auto-rows: 30px;
+    gap: 10px;
+  }
+
+  .gallery-tile:nth-child(1),
+  .gallery-tile:nth-child(4) {
+    grid-column: span 3;
+    grid-row: span 6;
+  }
+
+  .gallery-tile:nth-child(2),
+  .gallery-tile.tile-wide {
+    grid-column: span 6;
+    grid-row: span 5;
+  }
+
+  .gallery-tile:nth-child(3),
+  .gallery-tile:nth-child(5) {
+    grid-column: span 3;
+    grid-row: span 5;
+  }
+
+  .gallery-tile figcaption {
+    opacity: 1;
+    font-size: 0.7rem;
+  }
+
+  .detail-content {
+    padding: 1.5rem;
+  }
+
+  .detail-page {
+    padding: 2rem 1rem;
+  }
+}
+
+@media (max-width: 420px) {
+  .masonry-gallery {
+    grid-template-columns: repeat(2, 1fr);
+    grid-auto-rows: 145px;
+  }
+
+  .gallery-tile:nth-child(n) {
+    grid-column: span 1;
+    grid-row: span 1;
+  }
+
+  .gallery-tile:nth-child(2) {
+    grid-column: span 2;
+  }
+}
